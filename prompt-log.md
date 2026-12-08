@@ -13,3 +13,10 @@
 - **AI produced:** Draft specification, hedging formulas, sensitivity analysis plan, validation rules, and project README.
 - **My review:** Revised the sensitivity range, option premium treatment, and interest rate parity checks with AI assistance.
 - **Verification:** Confirmed that spec.md and README.md were committed to the correct GitHub folder. Market inputs remain placeholders, and the Excel model has not yet been built or tested.
+
+## 2026-12-07 — Stage 3 AI-Assisted Build and Audit
+
+- **Asked AI to do:** Build the Excel FX hedging model based on the Stage 2 technical specification for Scenario 29: Cloud Migration, assist with validation checks, and prepare the audit report.
+- **AI produced:** Excel workbook, hedging calculations, sensitivity analysis, chart, validation checks, and draft audit report.
+- **My review:** Reviewed the forward hedge, money-market hedge, option hedge, sensitivity analysis, and named input ranges. Identified an interest rate parity discrepancy of 0.095%, exceeding the 0.05% tolerance. Retained the assigned forward rate and documented the failed check.
+- **Verification:** Temporarily changed the spot rate from 1.1600 to 1.2000 and confirmed that the sensitivity table and chart recalculated automatically. Restored the original spot rate, saved the workbook, and uploaded model.xlsx and the audit report to GitHub. Individual formulas were not exhaustively inspected.
