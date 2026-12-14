@@ -27,3 +27,13 @@
 - **AI produced:** Suggested corrections to the put-at-strike and grid-spacing validation formulas.
 - **My review:** Updated cells B8, C8, B10, and C10 on the Notes worksheet. The original put validation did not directly check the sensitivity table result, and the original grid-spacing validation did not independently check all ten intervals. Both validation checks were revised.
 - **Verification:** The corrected workbook was uploaded to GitHub, and the audit report was updated. The interest rate parity discrepancy of approximately 0.095% remains documented as a failed check because it exceeds the 0.05% tolerance. The assigned financial inputs were retained. Final verification of the uploaded workbook remains pending.
+
+## 2026-12-14 — Stage 4 Market Data and Model Verification
+
+- **Asked AI to do:** Assist with identifying market data sources, updating the FX hedging workbook for Scenario 29, reviewing calculations, and preparing the market data memo.
+
+- **AI produced:** Guidance on updating market inputs, comparing hedging strategies, interpreting validation results, and drafting the market data memo.
+
+- **My review:** Updated the EUR/USD spot rate to 1.0754, the USD interest rate to 4.58%, and the EUR interest rate to 3.130%. Reviewed the forward hedge, money-market hedge, option hedge, and sensitivity analysis.
+
+- **Verification:** Compared the Excel results with the professor's FX Hedging Lab. The forward and money-market hedge results matched within rounding. The put option difference was explained by the workbook carrying the premium forward to settlement. The interest rate parity check remained a FAIL, and the assigned forward quote was retained. Uploaded the updated workbook and market data memo to GitHub. Final source verification remains pending.
