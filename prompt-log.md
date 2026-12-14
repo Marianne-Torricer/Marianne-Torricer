@@ -20,3 +20,10 @@
 - **AI produced:** Excel workbook, hedging calculations, sensitivity analysis, chart, validation checks, and draft audit report.
 - **My review:** Reviewed the forward hedge, money-market hedge, option hedge, sensitivity analysis, and named input ranges. Identified an interest rate parity discrepancy of 0.095%, exceeding the 0.05% tolerance. Retained the assigned forward rate and documented the failed check.
 - **Verification:** Temporarily changed the spot rate from 1.1600 to 1.2000 and confirmed that the sensitivity table and chart recalculated automatically. Restored the original spot rate, saved the workbook, and uploaded model.xlsx and the audit report to GitHub. Individual formulas were not exhaustively inspected.
+
+## 2026-12-13 — Stage 3 Follow-Up Audit and Corrections
+
+- **Asked AI to do:** Assist with reviewing the Excel validation formulas and updating the audit report following the professor's feedback.
+- **AI produced:** Suggested corrections to the put-at-strike and grid-spacing validation formulas.
+- **My review:** Updated cells B8, C8, B10, and C10 on the Notes worksheet. The original put validation did not directly check the sensitivity table result, and the original grid-spacing validation did not independently check all ten intervals. Both validation checks were revised.
+- **Verification:** The corrected workbook was uploaded to GitHub, and the audit report was updated. The interest rate parity discrepancy of approximately 0.095% remains documented as a failed check because it exceeds the 0.05% tolerance. The assigned financial inputs were retained. Final verification of the uploaded workbook remains pending.
