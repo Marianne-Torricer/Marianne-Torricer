@@ -66,3 +66,21 @@ The inspected named ranges referenced the corresponding input cells.
 The workbook was reviewed through numerical checks, named-range inspection, sensitivity analysis, and automatic recalculation testing. The original inputs were restored, and the workbook was saved.
 
 The interest rate parity discrepancy remains documented as an unresolved validation exception. No assigned input was changed to force the validation to pass.
+
+## 5. Follow-Up Audit and Corrections — December 13, 2026
+
+### Finding 6 — Put-at-Strike Validation
+
+The original validation calculated the option floor without directly checking the sensitivity table result. Cell B8 on the Notes worksheet was updated to reference PUT_7, and C8 was updated to compare the result against USD_FLOOR_PUT. The displayed proceeds remained $6,043,100.75, with a PASS status.
+
+### Finding 7 — Grid-Spacing Validation
+
+The original validation did not independently check every interval. Cell B10 was updated to check all ten intervals across the eleven settlement exchange rate scenarios. Cell C10 was updated to evaluate the maximum spacing error. The displayed result was 0.00, with a PASS status.
+
+### Finding 8 — Interest Rate Parity Exception
+
+The parity discrepancy remains approximately 0.095%, exceeding the required tolerance of 0.05%. The assigned forward rate was retained, and the FAIL status was intentionally left unchanged.
+
+### AI-Assisted Review
+
+The follow-up audit identified weaknesses in the original AI-assisted validation formulas. These corrections improve the reliability of the validation checks without changing the assigned financial inputs or expected hedge proceeds. The corrected workbook was saved and uploaded to GitHub. Final verification of the uploaded formulas remains pending.
