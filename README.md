@@ -11,3 +11,52 @@ Throughout my academic journey, I have developed an interest in business, person
 As I approach graduation, I look forward to gaining new experiences, developing my skills, and exploring career opportunities where I can make a meaningful contribution. My goal is to continue building a strong professional foundation while remaining open to new opportunities and experiences.
 
 This portfolio showcases my academic projects, professional experiences, and accomplishments as I continue working toward my future goals.
+
+## Academic Projects
+
+### FIN 321 – International Finance and Securities
+
+**FX Hedging Analysis | Scenario 29 – Cloud Migration**  
+University of Hawaiʻi at Mānoa | Fall 2026
+
+This project focuses on managing foreign exchange risk associated with a EUR 5.3 million receivable due in 182 days. Throughout the project, I developed a financial model to evaluate alternative hedging strategies, incorporated market data, conducted sensitivity analysis, and developed a financial recommendation for the CFO.
+
+The project demonstrates the application of international finance concepts, financial modeling, risk management, independent model validation, and AI-assisted financial analysis.
+
+#### Project Deliverables
+
+| Stage | Description | Deliverable |
+|---|---|---|
+| Stage 1 | Executive Brief and Exposure Analysis | [Executive Brief](docs/briefs/2026-11-12-cloud-migration-hedge-brief.md) |
+| Stage 2 | Financial Model Specification | [Technical Specification](capabilities/fx-hedging/spec.md) |
+| Stage 3 | AI-Assisted Model Development and Audit | [Excel Model](capabilities/fx-hedging/model.xlsx) / [Build and Audit Report](analysis/2026-12-07-cloud-migration-build-audit-analysis.md) |
+| Stage 4 | Market Data Collection and Model Population | [Market Data Memo](data/2026-12-14-29-market-data-memo.md) |
+| Stage 5 | Independent Validation and Executive Recommendation | [Validation Analysis](analysis/2026-12-18-29-validation-analysis.md) / [CFO Decision Memo](docs/decisions/2026-12-18-29-hedge-decision-memo.md) |
+
+#### Key Findings
+
+- Evaluated forward contracts, money-market hedges, currency options, and unhedged exposure.
+- Compared financial outcomes under different EUR/USD exchange rate scenarios.
+- Identified and investigated a covered interest parity discrepancy.
+- Compared independently generated LLM results against the Excel financial model.
+- Recommended a forward hedge with modeled proceeds of $6,203,650, subject to confirmation of the executable bank quote.
+
+#### Skills Applied
+
+- Financial Modeling and Microsoft Excel
+- International Finance and Foreign Exchange Risk Management
+- Market Data Research
+- Sensitivity and Scenario Analysis
+- Financial Model Validation
+- Executive Financial Reporting
+- AI-Assisted Analysis
+- GitHub Documentation and Version Control
+
+#### Additional Documentation
+
+- [Independent LLM Analysis](analysis/2026-12-18-29-independent-llm-output.md)
+- [AI Prompt Log](prompt-log.md)
+
+## Professional Resume
+
+[View My Resume](RESUME.md)
