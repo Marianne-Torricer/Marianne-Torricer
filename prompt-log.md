@@ -37,3 +37,54 @@
 - **My review:** Updated the EUR/USD spot rate to 1.0754, the USD interest rate to 4.58%, and the EUR interest rate to 3.130%. Reviewed the forward hedge, money-market hedge, option hedge, and sensitivity analysis.
 
 - **Verification:** Compared the Excel results with the professor's FX Hedging Lab. The forward and money-market hedge results matched within rounding. The put option difference was explained by the workbook carrying the premium forward to settlement. The interest rate parity check remained a FAIL, and the assigned forward quote was retained. Uploaded the updated workbook and market data memo to GitHub. Final source verification remains pending.
+
+## Stage 5 – Independent Validation and Decision Memo
+
+**Date:** December 18, 2026  
+**Scenario:** 29 – Cloud Migration  
+**AI Tool:** ChatGPT (Fresh Temporary Chat)  
+**Purpose:** Independent hedge analysis, model validation, and executive recommendation.
+
+### Prompt 1 – Independent LLM Execution
+
+Using only the following two documents, independently compute all hedge outcomes and recommend a hedging strategy to the CFO.
+
+Technical Specification:
+https://github.com/Marianne-Torricer/Marianne-Torricer/blob/main/capabilities/fx-hedging/spec.md
+
+Market Data Memo:
+https://github.com/Marianne-Torricer/Marianne-Torricer/blob/main/data/2026-12-14-29-market-data-memo.md
+
+Compute the forward, money-market, put option, call option, and unhedged outcomes. Include sensitivity analysis, the CIP-implied forward rate, calculations, assumptions, and any ambiguities identified in the documents.
+
+### Independent Execution Process
+
+The prompt was submitted in a fresh conversation using only the Stage 2 technical specification and Stage 4 market-data memo. Workbook results and previous calculations were not provided during the independent execution.
+
+The original response was preserved separately for transparency and reproducibility.
+
+### Follow-Up Analysis and AI Assistance
+
+After completing the independent execution, ChatGPT was used in a separate conversation to:
+
+- Compare the independent LLM results against the existing Excel workbook.
+- Identify and investigate numerical discrepancies.
+- Organize arithmetic calculations for hand verification.
+- Analyze the covered interest parity discrepancy.
+- Develop the technical specification retrospective.
+- Draft and organize the CFO decision memo.
+- Assist with Markdown formatting and repository organization.
+
+### Validation Findings
+
+The independent LLM and Excel workbook produced matching hedge outcomes across the three selected exchange rate scenarios.
+
+A discrepancy was identified in the percentage calculation of the covered interest parity deviation. The independent LLM reported 8.0634%, while the workbook reported 7.4617%. The difference reflects alternative denominators rather than a difference in the underlying exchange rate gap.
+
+The analysis supported a conditional forward contract recommendation, subject to confirmation of the executable bank quote and contractual terms.
+
+### Stage 5 Deliverables
+
+- [Original Independent LLM Response](analysis/2026-12-18-29-independent-llm-output.md)
+- [Validation Analysis](analysis/2026-12-18-29-validation-analysis.md)
+- [CFO Decision Memo](docs/decisions/2026-12-18-29-hedge-decision-memo.md)
